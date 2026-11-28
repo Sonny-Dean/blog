@@ -1,0 +1,53 @@
+.article {
+    display: flex;
+    flex-direction: column;
+    margin: 6rem;
+    margin-top: 4rem;
+    font-family: "Cormorant Garamond", serif;
+    gap: 2rem;
+    font-size: 1.25rem;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;  
+}
+
+.header h1 {
+    font-size: 4rem;
+}
+
+.header p {
+    font-style: italic;
+}
+
+.header time {
+    color: grey;
+}
+
+.body {
+    display: flow-root;
+    gap: 10px;
+}
+
+.img {
+    max-width: 30%;
+    float: left;
+    margin: 0 1.5rem 1rem 0; 
+}
+
+.body p:first-of-type::first-letter {
+  float: left;
+  font-size: 4.5rem;
+  line-height: 0.6;
+  padding: 0.5rem 0.3rem 0 0;
+  font-weight: 600;
+  color: #7a2e1f;   /* a deep red, like old printed books */
+}
+
+.body p {
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+

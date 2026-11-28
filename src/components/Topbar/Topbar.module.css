@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Libre Baskerville", serif;
+    position: sticky;
+    top: 0; /* tells where to stick the item */
+    z-index: 999;
+    color: white;
+    background-color: black;
+    padding: 10px;
+}
+
+.title {
+    font-size: 30px;
+}
+
+.navbar {
+    
+}

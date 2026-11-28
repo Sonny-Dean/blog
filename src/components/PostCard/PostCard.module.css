@@ -1,0 +1,46 @@
+.postCard {
+    display: flex;
+    border: 1px solid #a0a5a5;
+    height: 250px;
+    margin: 200px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    overflow: hidden;
+    font-family: "Cormorant Garamond", serif;
+}
+
+.cardImg {
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+
+.cardInfo {
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.title a {
+    text-decoration: none;
+    color: black;
+    font-size: 40px;
+    font-family: "Libre Baskerville", serif;
+}
+
+.summary {
+    font-size: 30px;
+    margin-top: 20px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Number of lines to show */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.date {
+    font-size: 24px;
+    color: #878b8b;
+}

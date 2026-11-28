@@ -1,0 +1,108 @@
+.header {
+    position: relative;
+    display: flex;
+    height: 350px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Libre Baskerville", serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    
+}
+
+.imgWrapper {
+    position: absolute;
+    inset: 0;           /* fills the header, no height needed */
+    overflow: hidden;
+}
+
+.headerImg {
+    display: block;
+    object-fit: cover;
+    object-position: top;
+    filter: blur(3px);
+    transform: scale(1.1);
+    width: 100%;
+}
+
+.headingText {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+
+.line {
+  width: 120px;
+  height: 1px;
+  margin: 1rem auto;          /* space above/below, and centers it */
+  background-color: white;
+  transform-origin: center;   /* grows outward from the middle */
+  animation: growLine 1s ease-out both;
+}
+
+@keyframes growLine {
+  from {
+    transform: scaleX(0);     /* starts with no width */
+  }
+  to {
+    transform: scaleX(1);     /* ends at its full 120px */
+  }
+}
+
+.lowerText{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: fadeUp 1.3s ease-out both;
+}
+
+.title {
+    font-size: 50px;
+}
+
+.subtitle {
+    font-style: italic;
+}
+
+.prefaceTotal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.preface {
+    display: flex;
+    justify-content: center;
+    animation: fadeDown 1.3s ease-out both;
+    gap: 20px;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+
+    gap: 0;                 /* words and dots start pressed together */
+  }
+  to {
+    opacity: 1;
+
+    gap: 1rem;              /* spread out to their normal spacing */
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);    /* starts slightly below */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
