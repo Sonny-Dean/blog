@@ -1,0 +1,83 @@
+.postNav {
+    display: flex;
+    justify-content: space-between;
+    margin: 6rem;
+    margin-top: 1rem;
+    border-top: 1px solid #ccc;
+}
+
+.older, .newer {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    text-decoration: none;
+    color: black;
+    padding: 3rem 3rem;
+    opacity: 0;
+}
+
+.visible .older {
+    animation: fadeFromLeft 1s ease-out both;
+}
+
+.visible .newer {
+    text-align: right;
+    animation: fadeFromRight 1s ease-out both;
+}
+
+@keyframes fadeFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-1.5rem);   /* starts a little to the left */
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(1.5rem);    /* starts a little to the right */
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .older,
+  .newer {
+    animation: none;
+  }
+}
+
+/*
+.older + .newer {
+  border-left: 1px solid #ccc;   /* the vertical line */ /*
+} */ /* In CSS, the last part of a selector is always the element that gets styled. 
+Everything before it is a condition that the element has to meet.*/
+
+.older:hover, .newer:hover {
+    opacity: 1;
+    color: #7a2e1f;
+}
+
+.postTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .older,
+  .newer {
+    opacity: 1;
+  }
+
+  .visible .older,
+  .visible .newer {
+    animation: none;
+  }
+}
