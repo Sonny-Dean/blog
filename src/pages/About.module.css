@@ -1,0 +1,31 @@
+.about {
+  margin: 4rem;
+  margin-bottom: 2rem;
+}
+
+.about p {
+  font-style: italic;
+}
+
+.abtImg {
+  margin-left: 4rem;
+  margin-right: 4rem;
+  width: 100%;
+}
+
+.left {
+  font-family: "Cormorant Garamond", serif;
+  margin: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.abtImg {
+  display: block;
+  margin-inline: auto; /* Centers left and right */
+  max-width: 100%; /* Prevents overflow on smaller screens */
+  height: 300px;
+  object-fit: cover;
+  margin: 4rem;
+}

@@ -69,6 +69,7 @@ export default function PostNav({ olderPost, newerPost }) {
 ### What each hook does
 
 **`useRef`: a handle on the real HTML element.**
+Quick lesson on `useRef`: While `useState` triggers a UI re-render, `useRef` updates silently in the background.  And while `useState` is immutable without the setter function, `useRef` can modify state directly via the .current (e.g., `countRef.current = 1`).  `useRef` is built for directly accessing DOM elements (e.g., `ref={inputRef}`).
 The observer needs the actual `<nav>` on the page, not JSX. `ref={navRef}` tells React "once you've put this `<nav>` on the page, store it in `navRef.current`."
 
 **`useState`: something that can change and update the page.**
