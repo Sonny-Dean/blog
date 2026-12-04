@@ -217,3 +217,9 @@ When the key changes, React treats it as a different component, removes the old 
 ## Testing it
 
 Open a long post and watch the footer as you scroll down. It should slide in only when it reaches the screen. On a short post, where the footer is already visible when the page loads, it animates right away. That's expected, since it's already in view.
+
+## The order:
+1) Your component function runs. You draw the blueprint. Your code runs from top to bottom and returns JSX, which is only a drawing of the <nav>. Nothing is built yet.
+2) React builds the real elements. The crew builds the house from the blueprint. React creates the actual <nav> and puts it on the page.
+3) React fills in the ref. Now that the house exists, React writes its address on the card you gave it. ref={navRef} was the blank card, and React writes the real <nav> into navRef.current.
+4) React runs your effects. Move-in day. useEffect is your to-do list for after the house is built, like "install a camera on the front porch." Here, that's observer.observe(navRef.current).
