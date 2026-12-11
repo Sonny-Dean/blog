@@ -1,5 +1,5 @@
 import styles from "./Topbar.module.css";
-import { Link } from "react-router";
+import { NavLink, Link } from "react-router";
 
 export default function Topbar() {
   return (
@@ -8,9 +8,9 @@ export default function Topbar() {
         Untitled
       </h1>
       <nav className={styles.navbar}>
-        <Link to="/">Home</ Link>
-        <Link to="/about">About</Link>
-        <Link to="/contact">Contact</Link>
+        <NavLink to="/" end className={({ isActive}) => (isActive ? styles.active : "")}>Home</ NavLink>
+        <NavLink to="/about" className={({ isActive}) => (isActive ? styles.active : "")}>About</NavLink>
+        <NavLink to="/contact" className={({ isActive}) => (isActive ? styles.active : "")}>Contact</NavLink>
       </nav>
     </header>
   )

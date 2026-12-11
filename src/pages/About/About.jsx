@@ -1,6 +1,6 @@
 import styles from "./About.module.css";
-import wellImage from "./kevin-gnutzmans-well-low.jpg";
-import portrait from "./Portrait from Cup Runneth Over.jpg";
+import wellImage from "../kevin-gnutzmans-well-low.jpg";
+import portrait from "../Portrait from Cup Runneth Over.jpg";
 
 export default function About() {
   return (

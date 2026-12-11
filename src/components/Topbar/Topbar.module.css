@@ -34,3 +34,8 @@
 .navbar a:hover {  /*Make it so font size increases to 1.2rem upon hover*/
     color: #7a2e1f;
 }
+
+.navbar .active {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}

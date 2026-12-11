@@ -1,6 +1,6 @@
 ---
 title: Testing Footer
-date: 2026-12-01
+date: 1026-12-01
 summary: The purpose of this post is to test the footer 
 image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
 altImg: "somebody's laptop"

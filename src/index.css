@@ -1,0 +1,13 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* index.css: the element that wraps your whole app */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

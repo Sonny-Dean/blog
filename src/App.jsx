@@ -3,8 +3,9 @@ import { Routes, Route } from "react-router";
 import Home from "./pages/Home.jsx";
 import Topbar from "./components/Topbar/Topbar";
 import Post from "./pages/Post";
-import About from "./pages/About.jsx";
+import About from "./pages/About/About.jsx";
 import Contact from "./pages/Contact/Contact.jsx";
+import Footer from "./components/Footer/Footer";
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <Footer />
     </>
   );
 }

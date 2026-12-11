@@ -1,10 +1,25 @@
 .aboutPage {
   padding: 4rem;
-  line-height: 1.5rem;
+  line-height: 2rem;
+}
+
+.aboutPage h2 {
+  font-size: 2rem;
+}
+
+.aboutPage p {
+  font-size: 1.25rem;
 }
 
 .about {
+  display: flex;
+  flex-direction: column;
   margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.about h1 {
+  font-size: 3rem;
 }
 
 .about p {
@@ -23,7 +38,7 @@
   display: flex;
   flex-direction: column;
   flex: 3;
-  gap: 2rem;
+  gap: 3rem;
 }
 
 .right {
