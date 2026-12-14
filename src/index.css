@@ -5,9 +5,7 @@
 }
 
 /* index.css: the element that wraps your whole app */
-#root {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+:root {
+  --topbar-height: 3.5rem;   /* adjust to taste */
 }
 
