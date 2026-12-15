@@ -15,3 +15,12 @@ export const posts = Object.entries(files) // turns object into list of [path, t
     return { slug, ...attributes, body }; // ...attributes copies title/date/summary into the object
   })
   .sort((a, b) => new Date(b.date) - new Date(a.date)); // puts the newest posts first
+
+/*
+  posts.filter(post =>
+    Object.values(item).some(value =>
+      typeof value === "String" &&
+      value.toLowerCase().includes(searchTerm.toLowerCase())
+    )
+  )
+  */

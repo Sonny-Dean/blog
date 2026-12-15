@@ -6,11 +6,20 @@ import styles from "./Home.module.css";
 
 
 export default function Home() {
+  const [query, setQuery] = useState("");
+  const q = query.toLowerCase();
+
+  const results = posts.filter((post) =>
+    post.title.toLowerCase().includes(q) ||
+    post.body.toLowerCase().includes(q)
+  );
+
   return (
     <>
       <Header/>
       <main className={styles.main}>
-        <SearchBar />
+        <SearchBar query={query} setQuery={setQuery}/>
+
         {posts.map((post) => (
           <PostCard
             key={post.slug}
