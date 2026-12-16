@@ -15,28 +15,34 @@ export default function Home() {
     post.title.toLowerCase().includes(q) ||
     post.body.toLowerCase().includes(q)
   );
+ 
+  {
 
+    return (
+      <>
+        <Header/>
+        <main className={styles.main}>
+          <SearchBar query={query} setQuery={setQuery} />
+        
+          {results.map((post) => {
+            const [before, match, after] = getSnippet(post.body, q);
+            const snippet = <>{before}{" "}<span>{match}</span>{" "}{after}</>;
 
-  return (
-    <>
-      <Header/>
-      <main className={styles.main}>
-        <SearchBar query={query} setQuery={setQuery} />
-      
-          {results.map((result) => (
-            <PostCard
-              key={result.slug}
-              title={result.title}
-              date={result.date}
-              summary={query === "" ? (result.summary) : (getSnippet(result.body, query))}
-              slug={result.slug}
-              image={result.image}
-              altImg={result.altImg}
-            />
-          ))}
-
-      </main>
-    </>
-  )
+            return (
+              <PostCard
+                key={post.slug}
+                title={post.title}
+                date={post.date}
+                summary={query === "" ? post.summary : snippet}
+                slug={post.slug}
+                image={post.image}
+                altImg={post.altImg}
+              />
+            );
+          })}
+        </main>
+      </>
+    );
+  }
 }
 
