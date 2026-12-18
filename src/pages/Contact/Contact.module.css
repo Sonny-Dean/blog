@@ -50,10 +50,10 @@
   transform: translateY(-1rem) translateX(-0.75rem) scale(0.8);
 }
 
-button {
+.contact button {
   font: inherit;
   border-radius: 3px;
-  background-color: #7a2e1f;
+  background-color: var(--highlight-color);
   color: white;
   padding: 1rem;
   width: 30%;
@@ -61,7 +61,7 @@ button {
   border: none;
 }
 
-button:hover {
+.contact button:hover {
   background-color: black;
 }
 

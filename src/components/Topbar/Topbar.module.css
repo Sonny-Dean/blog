@@ -36,7 +36,7 @@
 }
 
 .navbar a:hover {  /*Make it so font size increases to 1.2rem upon hover*/
-    color: #7a2e1f;
+    color: var(--highlight-color);
 }
 
 .navbar .active {

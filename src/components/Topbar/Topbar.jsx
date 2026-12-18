@@ -1,5 +1,7 @@
+import ThemeToggle from "../ThemeToggle/ThemeToggle";
 import styles from "./Topbar.module.css";
 import { NavLink, Link } from "react-router";
+
 
 export default function Topbar() {
   return (
@@ -12,6 +14,7 @@ export default function Topbar() {
         <NavLink to="/about" className={({ isActive}) => (isActive ? styles.active : "")}>About</NavLink>
         <NavLink to="/contact" className={({ isActive}) => (isActive ? styles.active : "")}>Contact</NavLink>
       </nav>
+      <ThemeToggle/>
     </header>
   )
 }

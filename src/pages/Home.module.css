@@ -10,4 +10,14 @@
 
 .main span {
     background-color: #DCC477;
+    border-radius: 2px;
+}
+
+.noResults {
+    display: flex;
+    justify-content: center;
+}
+
+.noResults p {
+    font-size: 2rem;
 }

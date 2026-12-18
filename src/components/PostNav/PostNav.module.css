@@ -11,7 +11,7 @@
     flex: 1;
     flex-direction: column;
     text-decoration: none;
-    color: black;
+    color: var(--text-color);
     padding: 3rem 3rem;
     opacity: 0;
 }
@@ -61,7 +61,7 @@ Everything before it is a condition that the element has to meet.*/
 
 .older:hover, .newer:hover {
     opacity: 1;
-    color: #7a2e1f;
+    color: var(--highlight-color);
 }
 
 .postTitle {

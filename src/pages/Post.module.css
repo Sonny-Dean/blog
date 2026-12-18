@@ -27,7 +27,7 @@
 }
 
 .header time {
-    color: grey;
+    color: var(--date-color);
 }
 
 .body {
@@ -47,7 +47,7 @@
   line-height: 0.6;
   padding: 0.5rem 0.3rem 0 0;
   font-weight: 600;
-  color: #7a2e1f;   /* a deep red, like old printed books */
+  color: var(--highlight-color);   /* a deep red, like old printed books */
 }
 
 .body p {

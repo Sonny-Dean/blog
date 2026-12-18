@@ -23,23 +23,27 @@ export default function Home() {
         <Header/>
         <main className={styles.main}>
           <SearchBar query={query} setQuery={setQuery} />
-        
-          {results.map((post) => {
-            const [before, match, after] = getSnippet(post.body, q);
-            const snippet = <>{before}{" "}<span>{match}</span>{" "}{after}</>;
+          {results.length === 0 ? (
+            <div className={styles.noResults}><p role="status">No results for "{query}"</p></div>
+          ) : (
+                results.map((post) => {
+                  const [before, match, after] = getSnippet(post.body, q);
+                  const snippet = <>{before}<span>{match}</span>{after}</>;
 
-            return (
-              <PostCard
-                key={post.slug}
-                title={post.title}
-                date={post.date}
-                summary={query === "" ? post.summary : snippet}
-                slug={post.slug}
-                image={post.image}
-                altImg={post.altImg}
-              />
-            );
-          })}
+                      return (
+                        <PostCard
+                          key={post.slug}
+                          title={post.title}
+                          date={post.date}
+                          summary={query === "" ? post.summary : snippet}
+                          slug={post.slug}
+                          image={post.image}
+                          altImg={post.altImg}
+                        />
+                      );
+                })
+             ) 
+          }
         </main>
       </>
     );

@@ -7,5 +7,9 @@
 /* index.css: the element that wraps your whole app */
 :root {
   --topbar-height: 3.5rem;   /* adjust to taste */
+  --highlight-color: #7a2e1f;
+  --date-color: grey;
+  --body-background: white;
+  --text-color: black;
 }
 

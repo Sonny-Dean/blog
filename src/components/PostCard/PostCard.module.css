@@ -26,7 +26,7 @@
 
 .title a {
     text-decoration: none;
-    color: black;
+    color: var(--text-color);
     font-size: 40px;
     font-family: "Libre Baskerville", serif;
 }
@@ -42,5 +42,5 @@
 
 .date {
     font-size: 24px;
-    color: #878b8b;
+    color: var(--date-color);
 }

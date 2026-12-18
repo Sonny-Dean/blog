@@ -63,7 +63,7 @@
 }
 
 .githubLink:hover {
-    color:#7a2e1f;
+    color: var(--highlight-color);
 }
 
 .backToTop {
@@ -75,5 +75,5 @@
 }
 
 .backToTop:hover {
-    color: #7a2e1f
+    color: var(--highlight-color);
 }
