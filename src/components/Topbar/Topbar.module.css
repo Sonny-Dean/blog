@@ -1,11 +1,7 @@
-* {
-    margin: 0;
-}
-
 .topbar {
     height: var(--topbar-height);
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
     font-family: "Libre Baskerville", serif;
     position: sticky;
@@ -13,11 +9,11 @@
     z-index: 999;
     color: white;
     background-color: black;
-    padding: 20px;
+    padding: 0 20px;
 }
 
 .title {
-    font-size: 30px;
+    font-size: 2rem;
     font-weight: 100;
 }
 
@@ -27,7 +23,6 @@
 }
 
 .navbar a {
-    display: flex;
     flex-direction: column;
     padding: .2rem;
     color: inherit;
@@ -45,4 +40,8 @@
     padding: .2rem;
     border-bottom: 1px solid white;
     font-weight: 600;
+}
+
+.toggle {
+    justify-self: end;
 }

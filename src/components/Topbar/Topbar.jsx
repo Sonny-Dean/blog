@@ -14,7 +14,9 @@ export default function Topbar() {
         <NavLink to="/about" className={({ isActive}) => (isActive ? styles.active : "")}>About</NavLink>
         <NavLink to="/contact" className={({ isActive}) => (isActive ? styles.active : "")}>Contact</NavLink>
       </nav>
-      <ThemeToggle/>
+      <div className={styles.toggle}>
+        <ThemeToggle />
+      </div>
     </header>
   )
 }

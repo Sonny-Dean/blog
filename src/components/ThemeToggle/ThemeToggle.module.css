@@ -1,0 +1,73 @@
+.checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle {
+  --toggle-width: 3.5rem;
+  --toggle-padding: 2px;
+  --knob-size: 1.5rem;
+
+  width: var(--toggle-width);
+  padding: 0 var(--toggle-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 2rem;
+  border-radius: 999px;
+  background-color: lightgrey;
+  position: relative;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.left,
+.right {
+  width: var(--knob-size);
+  height: var(--knob-size);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.right {
+    color: black;
+}
+
+.toggle::before {
+  content: "";
+  position: absolute;
+  background-color: black;
+  width: var(--knob-size);
+  height: var(--knob-size);
+  border-radius: 50%;
+  z-index: 1;
+  left: var(--toggle-padding);
+}
+
+.checkbox:focus-visible + .toggle {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.checkbox:checked + .toggle {
+  background-color: grey;
+  transition: 0.2s;
+}
+
+.checkbox:checked + .toggle .left {
+    color: black;
+}
+
+.checkbox:checked + .toggle .right {
+    color: white;
+}
+
+.checkbox:checked + .toggle::before {
+  transform: translateX(
+    calc(var(--toggle-width) - var(--knob-size) - 2 * var(--toggle-padding))
+  );
+}
