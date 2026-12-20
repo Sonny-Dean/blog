@@ -30,7 +30,7 @@
     font-size: 1rem;
 }
 
-.navbar a:hover {  /*Make it so font size increases to 1.2rem upon hover*/
+.navbar a:hover {  
     color: var(--highlight-color);
 }
 

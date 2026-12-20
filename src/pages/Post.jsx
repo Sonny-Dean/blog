@@ -37,7 +37,5 @@ export default function Post() {
       </article>
       <PostNav key={slug} olderPost={olderPost} newerPost={newerPost} />
     </main>    // Makes React treat each PostNav with a different slug as a different component
-
-
   );
 }

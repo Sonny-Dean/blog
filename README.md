@@ -1,5 +1,3 @@
-# Hi I'm gay
-
 my-blog/
 ├── src/
 │   ├── posts/

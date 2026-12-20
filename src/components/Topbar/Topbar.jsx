@@ -3,7 +3,7 @@ import styles from "./Topbar.module.css";
 import { NavLink, Link } from "react-router";
 
 
-export default function Topbar() {
+export default function Topbar({darkMode, setDarkMode}) { // TEMPORARY PROP DRILLING
   return (
     <header className={styles.topbar}>
       <h1 className={styles.title}>
@@ -15,7 +15,7 @@ export default function Topbar() {
         <NavLink to="/contact" className={({ isActive}) => (isActive ? styles.active : "")}>Contact</NavLink>
       </nav>
       <div className={styles.toggle}>
-        <ThemeToggle />
+        <ThemeToggle darkMode={darkMode} setDarkMode={setDarkMode}/>
       </div>
     </header>
   )
