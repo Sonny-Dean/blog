@@ -14,3 +14,8 @@
   --text-color: black;
 }
 
+:root[data-theme="dark"] {
+  --body-background: #181A1B;
+  --text-color: white;
+}
+
