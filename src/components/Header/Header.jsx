@@ -1,9 +1,16 @@
 import styles from "./Header.module.css"
+import { useEffect, useState } from "react";
 
 export default function Header() {
+  const [fontsReady, setFontsReady] = useState(false);
+
+  useEffect(() => {
+    document.fonts.ready.then(() => setFontsReady(true));
+  }, []);
+
   return (
     <header className={styles.header}>
-      <div className={styles.headingText}>
+      <div className={`${styles.headingText} ${fontsReady ? styles.ready : ""}`}>
         <div className={styles.prefaceTotal}>
           <div className={styles.line} aria-hidden="true"></div>
           <div className={styles.preface}>

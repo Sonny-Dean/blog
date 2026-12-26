@@ -10,12 +10,10 @@ export default function PostCard({
   altImg,
 }) {
   return (
-    <div className={styles.postCard}>
+    <Link to={`/posts/${slug}`} className={styles.cardLink}><div className={styles.postCard}>
       <img className={styles.cardImg} src={image} alt={altImg} />
       <div className={styles.cardInfo}>
-        <h2 className={styles.title}>
-          <Link to={`/posts/${slug}`}>{title}</Link>
-        </h2>
+        <h2 className={styles.title}>{title}</h2>
         <time className={styles.date}>
         {new Date(date).toLocaleDateString("en-US", {
             year: "numeric",
@@ -28,6 +26,6 @@ export default function PostCard({
         <p className={styles.summary}>{summary}</p>
           
       </div>
-    </div>
+    </div></Link>
   );
 }

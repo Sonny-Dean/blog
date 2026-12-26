@@ -11,7 +11,10 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 
 
 function App() {
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(
+    () => localStorage.getItem("theme") === "dark"
+  );
+
   return (
     <div className="app">
       <ScrollToTop />
@@ -19,7 +22,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/posts/:slug" element={<Post />} />
-        // ":slug" is a placeholder that matches any post name, and it's what useParams() reads.
+        {/* ":slug" is a placeholder that matches any post name, and it's what useParams() reads. */}
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
