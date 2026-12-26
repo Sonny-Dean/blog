@@ -16,7 +16,7 @@
 
 .postCard {
     display: flex;
-    border: 1px solid #a0a5a5;
+    border: 1px solid grey;
     height: 250px;
     border-radius: 3px;
     overflow: hidden;

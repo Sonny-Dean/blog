@@ -34,31 +34,6 @@
     color: white;
 }
 
-.line {
-  width: 120px;
-  height: 1px;
-  margin: 1rem auto;          /* space above/below, and centers it */
-  background-color: white;
-  transform-origin: center;   /* grows outward from the middle */
-  animation: growLine 1.3s ease-out both;
-}
-
-@keyframes growLine {
-  from {
-    transform: scaleX(0);     /* starts with no width */
-  }
-  to {
-    transform: scaleX(1);     /* ends at its full 120px */
-  }
-}
-
-.lowerText{
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    animation: fadeUp 1.3s ease-out both;
-}
-
 .title {
     font-size: 50px;
 }
@@ -74,10 +49,47 @@
     gap: 1.5rem;
 }
 
+.line {
+  width: 120px;
+  height: 1px;
+  margin: 1rem auto;          /* space above/below, and centers it */
+  background-color: white;
+  transform-origin: center;   /* grows outward from the middle */
+  transform: scaleX(0); /* makes it start in the same state as the first frame of each animation so there's no visible jump when the animation begins */
+}
+
 .preface {
-    display: flex;
-    justify-content: center;
-    animation: fadeDown 1.3s ease-out both;
+  display: flex;
+  justify-content: center;
+  opacity: 0; /* starts in the same state as the beginning of the animation */
+}
+
+.lowerText{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  opacity: 0; /* starts in the same state as the beginning of the animation */
+}
+
+.ready .line {
+  animation: growLine 1.3s ease-out both;
+}
+
+.ready .preface {
+  animation: fadeDown 1.3s ease-out both;
+}
+
+.ready .lowerText {
+  animation: fadeUp 1.3s ease-out both;
+}
+
+@keyframes growLine {
+  from {
+    transform: scaleX(0);     /* starts with no width */
+  }
+  to {
+    transform: scaleX(1);     /* ends at its full 120px */
+  }
 }
 
 @keyframes fadeDown {
