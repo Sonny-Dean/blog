@@ -23,7 +23,7 @@ export default function Header() {
           <div className={styles.line} aria-hidden="true"></div>
         </div>
         <div className={styles.lowerText}>
-          <div className={styles.title}>Untitled</div>
+          <h1 className={styles.title}>Untitled</h1>
           <div className={styles.subtitle}>The untitled subtitle</div>
         </div>
       </div>

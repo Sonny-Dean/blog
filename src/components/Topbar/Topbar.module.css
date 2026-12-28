@@ -17,9 +17,17 @@
     font-weight: 100;
 }
 
+/*
+.navbar.toggle {
+    display: flex;
+    justify-content: space-between;
+}
+    */
+
 .navbar {
     display: flex;
     gap: 2rem;
+    position: left;
 }
 
 .navbar a {
@@ -42,6 +50,55 @@
     font-weight: 600;
 }
 
+
 .toggle {
     justify-self: end;
+}
+
+.hamburger {
+   filter: invert(100%);
+   border: none;
+   display: none; 
+}
+
+@media (max-width: 700px) {
+
+    .topbar {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .title {
+        font-size: 1rem;
+    }
+
+    .rightGroup {
+        display: flex;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        gap: 0;
+        padding: 1rem 20px;
+        background-color: black;
+    }
+
+    .navbar.open {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar.open .active {
+        border-bottom: none;
+    }
+
 }
