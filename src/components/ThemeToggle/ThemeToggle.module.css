@@ -72,3 +72,7 @@
     calc(var(--toggle-width) - var(--knob-size) - 2 * var(--toggle-padding))
   );
 }
+
+@media (max-width: 700px){
+
+}

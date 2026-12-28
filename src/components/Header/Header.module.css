@@ -17,7 +17,6 @@
 
 .headerImg {
     display: block;
-    object-fit: cover;
     object-position: top;
     filter: blur(3px);
     transform: scale(1.1);
@@ -121,6 +120,10 @@
 
 
 @media (max-width: 700px) {
+
+  .header {
+    height: 200px;
+  }
 
   .preface {
     font-size: .5rem;

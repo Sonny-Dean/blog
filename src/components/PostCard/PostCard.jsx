@@ -11,7 +11,7 @@ export default function PostCard({
 }) {
   return (
     <Link to={`/posts/${slug}`} className={styles.cardLink}><div className={styles.postCard}>
-      <img className={styles.cardImg} src={image} alt={altImg} />
+      <div className={styles.imgWrapper}><img className={styles.cardImg} src={image} alt={altImg} /></div>
       <div className={styles.cardInfo}>
         <h2 className={styles.title}>{title}</h2>
         <time className={styles.date}>

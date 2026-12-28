@@ -8,8 +8,8 @@ export default function Footer() {
   return (
     <div className={styles.footer}>
       <div className={styles.title}>
-        <h2>Untitled Blog</h2>
-        <h6>Lorem, Ipsum, and Other Important Matters</h6>
+        <h1>Untitled Blog</h1>
+        <p>Lorem, Ipsum, and Other Important Matters</p>
       </div>
       <div className={styles.horizontalLine}></div>
       <div className={styles.bottom}>
@@ -17,7 +17,7 @@ export default function Footer() {
         <div className={styles.verticalLine}></div>
         <a className={styles.githubLink} target="_blank" href="https://github.com/Sonny-Dean/blog">
             <img src={githubIcon} className={styles.icon}></img>
-            <p>Built with React • View on GitHub</p> 
+            <div className={styles.ad}><span>Built with React</span> <span>•</span> <span>View on GitHub</span></div> 
         </a>
         <div className={styles.verticalLine}></div>     
         <a className={styles.backToTop} href="#top"><FontAwesomeIcon icon={faArrowUp} />Back to top</a> 

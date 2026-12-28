@@ -50,7 +50,7 @@
 }
 
 .summary {
-    font-size: 30px;
+    font-size: 2rem;
     margin-top: 20px;
     display: -webkit-box;
     -webkit-line-clamp: 2; /* Number of lines to show */
@@ -61,4 +61,44 @@
 .date {
     font-size: 24px;
     color: var(--date-color);
+}
+
+@media (max-width: 700px) {
+
+    .postCard {
+        height: auto;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .imgWrapper {
+        display: flex;
+        align-items: center;
+        flex: 0 0 40%;
+        min-width: 0;
+    }
+    
+    .postCard img {
+        height: auto;
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .cardInfo {
+        margin: 0px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .date {
+        font-size: 1rem;
+    }
+
+    .summary {
+        font-size: 1rem;
+    }
 }
