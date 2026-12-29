@@ -73,6 +73,18 @@
   );
 }
 
-@media (max-width: 700px){
+@media (max-width: 700px) {
+  .toggle {
+    --toggle-width: 2.75rem;
+    --toggle-height: 1.5rem;
+    --knob-size: 1.15rem;
+    --toggle-padding: calc((var(--toggle-height) - var(--knob-size)) / 2);
 
+    height: var(--toggle-height);
+  }
+
+  .left,
+  .right {
+    font-size: 0.7rem;   /* shrink the sun and moon icons */
+  }
 }

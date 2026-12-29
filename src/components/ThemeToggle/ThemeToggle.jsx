@@ -3,8 +3,13 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faMoon } from "@fortawesome/free-regular-svg-icons";
 import { faSun } from "@fortawesome/free-regular-svg-icons";
 import { useEffect } from "react";
+import { ThemeContext } from "../../lib/ThemeContext";
+import { useContext } from "react";
 
-export default function ThemeToggle({darkMode, setDarkMode}) { // TEMPORARY PROP DRILLING
+export default function ThemeToggle(/*{darkMode, setDarkMode}*/) { // TEMPORARY PROP DRILLING
+
+  const { darkMode, setDarkMode } = useContext(ThemeContext);
+
   function toggleTheme(e) {
     setDarkMode(e.target.checked);
     console.log(darkMode);  // FOR DEBUGGING

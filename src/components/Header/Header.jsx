@@ -1,5 +1,6 @@
 import styles from "./Header.module.css"
 import { useEffect, useState } from "react";
+import HeaderPhoto from "./headerPhoto.avif";
 
 export default function Header() {
   const [fontsReady, setFontsReady] = useState(false);
@@ -27,7 +28,7 @@ export default function Header() {
           <div className={styles.subtitle}>The untitled subtitle</div>
         </div>
       </div>
-      <div className={styles.imgWrapper}><img className={styles.headerImg} src="https://images.unsplash.com/photo-1785707022940-648a55d2ab6f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Picture of antique books" /></div>
+      <div className={styles.imgWrapper}><img className={styles.headerImg} src={HeaderPhoto} alt="Picture of antique books" /></div>
 
     </header>
   )

@@ -12,11 +12,13 @@
   --date-color: grey;
   --body-background: white;
   --text-color: black;
+  --contact-background: #f2f0ef;
 }
 
 :root[data-theme="dark"] {
   --body-background: #181A1B;
   --text-color: white;
+  --contact-background: #232323;
 }
 
 

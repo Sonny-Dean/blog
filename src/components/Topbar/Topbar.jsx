@@ -8,7 +8,7 @@ import { faBars } from "@fortawesome/free-solid-svg-icons";
 
 
 
-export default function Topbar({ darkMode, setDarkMode }) { // TEMPORARY PROP DRILLING
+export default function Topbar(/*{ darkMode, setDarkMode }*/) { // TEMPORARY PROP DRILLING
 
   // --- For responsive design
   const [menuOpen, setMenuOpen] = useState(false);
@@ -32,7 +32,7 @@ export default function Topbar({ darkMode, setDarkMode }) { // TEMPORARY PROP DR
         </nav>  {/* Random: ctrl + shift + p --> Join Lines will put your selection on one line */}
 
         <div className={styles.rightGroup}>
-          <div className={styles.toggle}><ThemeToggle darkMode={darkMode} setDarkMode={setDarkMode} /></div>
+          <div className={styles.toggle}><ThemeToggle /*darkMode={darkMode} setDarkMode={setDarkMode}*/ /></div>
           <button 
             type="button"
             className={styles.hamburger}
